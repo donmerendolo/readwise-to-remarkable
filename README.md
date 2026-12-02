@@ -1,3 +1,6 @@
+> [!CAUTION]
+> **THIS PROJECT IS UNMAINTAINED**
+
 # Readwise to reMarkable
 
 ![readwise-to-remarkable](image.png)
